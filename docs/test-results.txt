@@ -1,0 +1,407 @@
+
+> viva-interview-studio@2.0.0 check
+> npm run build && npm test
+
+
+> viva-interview-studio@2.0.0 build
+> node scripts/check.js
+
+Syntax and configuration checks passed. No bundling required.
+
+> viva-interview-studio@2.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: Missing metadata: ""
+ok 1 - Missing metadata: ""
+  ---
+  duration_ms: 1.337894
+  type: 'test'
+  ...
+# Subtest: Missing metadata: " "
+ok 2 - Missing metadata: " "
+  ---
+  duration_ms: 1.089701
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "null"
+ok 3 - Missing metadata: "null"
+  ---
+  duration_ms: 0.166635
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "undefined"
+ok 4 - Missing metadata: "undefined"
+  ---
+  duration_ms: 0.113016
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "N/A"
+ok 5 - Missing metadata: "N/A"
+  ---
+  duration_ms: 0.116041
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "unknown"
+ok 6 - Missing metadata: "unknown"
+  ---
+  duration_ms: 0.090933
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "none"
+ok 7 - Missing metadata: "none"
+  ---
+  duration_ms: 0.16361
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "{{college}}"
+ok 8 - Missing metadata: "{{college}}"
+  ---
+  duration_ms: 0.088961
+  type: 'test'
+  ...
+# Subtest: Missing metadata: "${city}"
+ok 9 - Missing metadata: "${city}"
+  ---
+  duration_ms: 0.522537
+  type: 'test'
+  ...
+# Subtest: Missing metadata: null
+ok 10 - Missing metadata: null
+  ---
+  duration_ms: 0.769641
+  type: 'test'
+  ...
+# Subtest: Confirmed name
+ok 11 - Confirmed name
+  ---
+  duration_ms: 0.16326
+  type: 'test'
+  ...
+# Subtest: Corrected city
+ok 12 - Corrected city
+  ---
+  duration_ms: 0.267954
+  type: 'test'
+  ...
+# Subtest: Unconfirmed college
+ok 13 - Unconfirmed college
+  ---
+  duration_ms: 0.10214
+  type: 'test'
+  ...
+# Subtest: Immediate notice
+ok 14 - Immediate notice
+  ---
+  duration_ms: 0.532622
+  type: 'test'
+  ...
+# Subtest: 30 days
+ok 15 - 30 days
+  ---
+  duration_ms: 0.112034
+  type: 'test'
+  ...
+# Subtest: Negotiable notice
+ok 16 - Negotiable notice
+  ---
+  duration_ms: 0.107999
+  type: 'test'
+  ...
+# Subtest: Policy: substantive
+ok 17 - Policy: substantive
+  ---
+  duration_ms: 0.358456
+  type: 'test'
+  ...
+# Subtest: Policy: partial
+ok 18 - Policy: partial
+  ---
+  duration_ms: 0.106186
+  type: 'test'
+  ...
+# Subtest: Policy: incorrect
+ok 19 - Policy: incorrect
+  ---
+  duration_ms: 0.060609
+  type: 'test'
+  ...
+# Subtest: Policy: ambiguous
+ok 20 - Policy: ambiguous
+  ---
+  duration_ms: 0.09507
+  type: 'test'
+  ...
+# Subtest: Policy: audio_unclear
+ok 21 - Policy: audio_unclear
+  ---
+  duration_ms: 0.319919
+  type: 'test'
+  ...
+# Subtest: Policy: repeat
+ok 22 - Policy: repeat
+  ---
+  duration_ms: 0.232372
+  type: 'test'
+  ...
+# Subtest: Policy: interruption
+ok 23 - Policy: interruption
+  ---
+  duration_ms: 0.093697
+  type: 'test'
+  ...
+# Subtest: Policy: language_switch
+ok 24 - Policy: language_switch
+  ---
+  duration_ms: 0.093227
+  type: 'test'
+  ...
+# Subtest: Policy: unknown
+ok 25 - Policy: unknown
+  ---
+  duration_ms: 0.282294
+  type: 'test'
+  ...
+# Subtest: Policy: skip
+ok 26 - Policy: skip
+  ---
+  duration_ms: 0.110001
+  type: 'test'
+  ...
+# Subtest: Policy: stop
+ok 27 - Policy: stop
+  ---
+  duration_ms: 0.140476
+  type: 'test'
+  ...
+# Subtest: Policy: wrong_number
+ok 28 - Policy: wrong_number
+  ---
+  duration_ms: 0.201927
+  type: 'test'
+  ...
+# Subtest: Policy: not_interested
+ok 29 - Policy: not_interested
+  ---
+  duration_ms: 0.042122
+  type: 'test'
+  ...
+# Subtest: Policy: busy
+ok 30 - Policy: busy
+  ---
+  duration_ms: 0.058375
+  type: 'test'
+  ...
+# Subtest: Policy: consent_declined
+ok 31 - Policy: consent_declined
+  ---
+  duration_ms: 0.042873
+  type: 'test'
+  ...
+# Subtest: Bound probes
+ok 32 - Bound probes
+  ---
+  duration_ms: 0.042903
+  type: 'test'
+  ...
+# Subtest: Exit overrides probe budget
+ok 33 - Exit overrides probe budget
+  ---
+  duration_ms: 0.037455
+  type: 'test'
+  ...
+# Subtest: Hindi quote
+ok 34 - Hindi quote
+  ---
+  duration_ms: 0.180485
+  type: 'test'
+  ...
+# Subtest: Reject agent quote
+ok 35 - Reject agent quote
+  ---
+  duration_ms: 0.04052
+  type: 'test'
+  ...
+# Subtest: Reject fabricated quote
+ok 36 - Reject fabricated quote
+  ---
+  duration_ms: 0.066918
+  type: 'test'
+  ...
+# Subtest: Incomplete allowed
+ok 37 - Incomplete allowed
+  ---
+  duration_ms: 0.070463
+  type: 'test'
+  ...
+# Subtest: Completed requires 3 questions
+ok 38 - Completed requires 3 questions
+  ---
+  duration_ms: 0.038256
+  type: 'test'
+  ...
+# Subtest: Unverified quotes cannot become supported observations
+ok 39 - Unverified quotes cannot become supported observations
+  ---
+  duration_ms: 1.14473
+  type: 'test'
+  ...
+# Subtest: Question bank contains 20 unique bilingual questions
+ok 40 - Question bank contains 20 unique bilingual questions
+  ---
+  duration_ms: 0.543759
+  type: 'test'
+  ...
+# Subtest: Demo server serves app, fixtures and blocks live import
+ok 41 - Demo server serves app, fixtures and blocks live import
+  ---
+  duration_ms: 137.903147
+  type: 'test'
+  ...
+# Subtest: Review auth and idempotent normalized import
+ok 42 - Review auth and idempotent normalized import
+  ---
+  duration_ms: 83.216273
+  type: 'test'
+  ...
+# Subtest: Normalized queue requires ingest token and persists before acknowledgement
+ok 43 - Normalized queue requires ingest token and persists before acknowledgement
+  ---
+  duration_ms: 597.344992
+  type: 'test'
+  ...
+# (node:2975) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Duplicate and conflicting events do not overwrite reports
+ok 44 - Duplicate and conflicting events do not overwrite reports
+  ---
+  duration_ms: 7.48427
+  type: 'test'
+  ...
+# Subtest: Notes and deletion are persisted
+ok 45 - Notes and deletion are persisted
+  ---
+  duration_ms: 1.85224
+  type: 'test'
+  ...
+# Subtest: Invalid input cannot create a report
+ok 46 - Invalid input cannot create a report
+  ---
+  duration_ms: 1.247091
+  type: 'test'
+  ...
+# (node:3016) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Both synthetic language fixtures complete four scoped primary questions
+ok 47 - Both synthetic language fixtures complete four scoped primary questions
+  ---
+  duration_ms: 2.943463
+  type: 'test'
+  ...
+# Subtest: Evidence cannot match a different question
+ok 48 - Evidence cannot match a different question
+  ---
+  duration_ms: 0.405005
+  type: 'test'
+  ...
+# Subtest: Ambiguous repeated candidate quote is not assigned to arbitrary turn
+ok 49 - Ambiguous repeated candidate quote is not assigned to arbitrary turn
+  ---
+  duration_ms: 0.153295
+  type: 'test'
+  ...
+# Subtest: Untagged transcript cannot produce a scoped match
+ok 50 - Untagged transcript cannot produce a scoped match
+  ---
+  duration_ms: 0.225952
+  type: 'test'
+  ...
+# Subtest: Duplicate question IDs are rejected
+ok 51 - Duplicate question IDs are rejected
+  ---
+  duration_ms: 0.908815
+  type: 'test'
+  ...
+# Subtest: Language switch never advances question at probe limit
+ok 52 - Language switch never advances question at probe limit
+  ---
+  duration_ms: 0.132705
+  type: 'test'
+  ...
+# Subtest: Rehearsal completes four questions and retains index on language switch
+ok 53 - Rehearsal completes four questions and retains index on language switch
+  ---
+  duration_ms: 0.696473
+  type: 'test'
+  ...
+# Subtest: Rehearsal exits: Wrong number
+ok 54 - Rehearsal exits: Wrong number
+  ---
+  duration_ms: 0.292229
+  type: 'test'
+  ...
+# Subtest: Rehearsal exits: Callback requested
+ok 55 - Rehearsal exits: Callback requested
+  ---
+  duration_ms: 0.394549
+  type: 'test'
+  ...
+# Subtest: Rehearsal exits: Candidate ended
+ok 56 - Rehearsal exits: Candidate ended
+  ---
+  duration_ms: 0.412045
+  type: 'test'
+  ...
+# Subtest: Rehearsal exits: Consent declined
+ok 57 - Rehearsal exits: Consent declined
+  ---
+  duration_ms: 0.158953
+  type: 'test'
+  ...
+# Subtest: Durable queue deduplicates, drains and isolates conflicts
+ok 58 - Durable queue deduplicates, drains and isolates conflicts
+  ---
+  duration_ms: 6.027271
+  type: 'test'
+  ...
+# Subtest: Retention purges report notes and events together
+ok 59 - Retention purges report notes and events together
+  ---
+  duration_ms: 0.904779
+  type: 'test'
+  ...
+# Subtest: Technical symbols are not collapsed into an unrelated quote
+ok 60 - Technical symbols are not collapsed into an unrelated quote
+  ---
+  duration_ms: 0.087348
+  type: 'test'
+  ...
+# Subtest: Overlong quote is not silently truncated into supported evidence
+ok 61 - Overlong quote is not silently truncated into supported evidence
+  ---
+  duration_ms: 0.168318
+  type: 'test'
+  ...
+# Subtest: Accepted event survives a database reopen before processing
+ok 62 - Accepted event survives a database reopen before processing
+  ---
+  duration_ms: 15.990841
+  type: 'test'
+  ...
+# Subtest: Question bank includes alternative approaches and misconceptions for all 20 entries
+ok 63 - Question bank includes alternative approaches and misconceptions for all 20 entries
+  ---
+  duration_ms: 0.239302
+  type: 'test'
+  ...
+1..63
+# tests 63
+# suites 0
+# pass 63
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 885.405636
+
+Browser smoke test: not executed successfully; managed Chromium blocked localhost navigation (ERR_BLOCKED_BY_ADMINISTRATOR). Python syntax check passed.

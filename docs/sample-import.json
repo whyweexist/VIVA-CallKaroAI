@@ -1,0 +1,128 @@
+{
+  "call_id": "DEMO-EN-001",
+  "applicant_id": "demo-arjun",
+  "agent_version": "local-v2",
+  "status": "completed",
+  "language": "en",
+  "duration_seconds": 384,
+  "primary_questions_asked": 4,
+  "original_metadata": {
+    "name": "Arjun Mehta",
+    "college": "ABC Institute of Technology",
+    "graduation_year": 2025,
+    "city": "Indore"
+  },
+  "confirmed_metadata": {
+    "name": "Arjun Mehta",
+    "college": "ABC Institute of Technology",
+    "graduation_year": 2025,
+    "city": "Indore",
+    "notice_period": "30 days"
+  },
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "How would you detect duplicates?",
+      "question_id": "Q01"
+    },
+    {
+      "role": "candidate",
+      "text": "I would use a hash set and check each element.",
+      "question_id": "Q01"
+    },
+    {
+      "role": "agent",
+      "text": "What if memory is limited?",
+      "question_id": "Q01"
+    },
+    {
+      "role": "candidate",
+      "text": "Sort first and compare adjacent elements.",
+      "question_id": "Q01"
+    },
+    {
+      "role": "agent",
+      "text": "What is a database index?",
+      "question_id": "Q02"
+    },
+    {
+      "role": "candidate",
+      "text": "It helps find rows without scanning every row.",
+      "question_id": "Q02"
+    },
+    {
+      "role": "agent",
+      "text": "What about frequent updates?",
+      "question_id": "Q02"
+    },
+    {
+      "role": "candidate",
+      "text": "The index also needs updating.",
+      "question_id": "Q02"
+    },
+    {
+      "role": "agent",
+      "text": "How would you prevent duplicate operations after an API timeout?",
+      "question_id": "Q03"
+    },
+    {
+      "role": "candidate",
+      "text": "I am not sure.",
+      "question_id": "Q03"
+    },
+    {
+      "role": "agent",
+      "text": "How would you investigate a slow API?",
+      "question_id": "Q04"
+    },
+    {
+      "role": "candidate",
+      "text": "I would check logs and latency metrics.",
+      "question_id": "Q04"
+    },
+    {
+      "role": "agent",
+      "text": "What would you inspect next?",
+      "question_id": "Q04"
+    },
+    {
+      "role": "candidate",
+      "text": "I would compare database and external service timings.",
+      "question_id": "Q04"
+    }
+  ],
+  "technical_evidence": [
+    {
+      "question_id": "Q01",
+      "competency": "Data structures",
+      "question": "How would you detect duplicates?",
+      "candidate_quote": "I would use a hash set and check each element.",
+      "answer_summary": "Proposed a hash set.",
+      "followup_summary": "Sort first and compare adjacent elements."
+    },
+    {
+      "question_id": "Q02",
+      "competency": "Databases",
+      "question": "What is a database index?",
+      "candidate_quote": "It helps find rows without scanning every row.",
+      "answer_summary": "Explained lookup without a full scan.",
+      "followup_summary": "The index also needs updating."
+    },
+    {
+      "question_id": "Q03",
+      "competency": "API reliability",
+      "question": "How would you prevent duplicate operations after an API timeout?",
+      "candidate_quote": "I am not sure.",
+      "answer_summary": "No approach established.",
+      "followup_summary": null
+    },
+    {
+      "question_id": "Q04",
+      "competency": "Debugging",
+      "question": "How would you investigate a slow API?",
+      "candidate_quote": "I would check logs and latency metrics.",
+      "answer_summary": "Suggested logs and latency metrics.",
+      "followup_summary": "I would compare database and external service timings."
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+[
+  {
+    "id": "Q01",
+    "competency": "Data structures",
+    "difficulty": "foundational",
+    "en": "How would you detect duplicates in an array efficiently?",
+    "hi": "Array में duplicates efficiently कैसे check करेंगे?",
+    "concepts": [
+      "hash set",
+      "sorting",
+      "complexity"
+    ],
+    "practical_followup_en": "How would your approach change with limited memory?",
+    "practical_followup_hi": "Memory कम हो तो approach कैसे बदलेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Sort then compare neighbors; use a bounded-domain bitset if justified.",
+    "known_misconceptions": "A nested scan is always O(n); hashing has no memory cost."
+  },
+  {
+    "id": "Q02",
+    "competency": "Databases",
+    "difficulty": "foundational",
+    "en": "What is a database index and why can it improve query speed?",
+    "hi": "Database index क्या है और query speed कैसे improve करता है?",
+    "concepts": [
+      "lookup",
+      "scan",
+      "write overhead"
+    ],
+    "practical_followup_en": "What happens when indexed rows are updated frequently?",
+    "practical_followup_hi": "Frequent updates होने पर क्या trade-off होगा?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "B-tree or hash index depending on query shape; explain selective lookup.",
+    "known_misconceptions": "Every index makes all queries faster; indexes never affect writes."
+  },
+  {
+    "id": "Q03",
+    "competency": "API reliability",
+    "difficulty": "foundational",
+    "en": "How would you prevent a timed-out API retry from performing an operation twice?",
+    "hi": "API timeout के बाद retry में duplicate operation कैसे रोकेंगे?",
+    "concepts": [
+      "idempotency",
+      "unique key",
+      "atomic persistence"
+    ],
+    "practical_followup_en": "How would protection survive a server restart?",
+    "practical_followup_hi": "Server restart के बाद protection कैसे काम करेगी?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Idempotency key with atomic uniqueness; naturally idempotent operation if semantics permit.",
+    "known_misconceptions": "Retry alone prevents duplication; in-memory flag survives restarts."
+  },
+  {
+    "id": "Q04",
+    "competency": "Debugging",
+    "difficulty": "foundational",
+    "en": "How would you investigate an API that suddenly became slow?",
+    "hi": "अचानक slow हुई API को कैसे investigate करेंगे?",
+    "concepts": [
+      "logs",
+      "metrics",
+      "dependencies",
+      "hypothesis"
+    ],
+    "practical_followup_en": "How would you distinguish database latency from external API latency?",
+    "practical_followup_hi": "Database और external API की latency में फर्क कैसे पता करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Trace spans, profile slow paths, compare recent deployments or dependency metrics.",
+    "known_misconceptions": "Restarting proves root cause; average latency alone captures tail latency."
+  },
+  {
+    "id": "Q05",
+    "competency": "Software design",
+    "difficulty": "foundational",
+    "en": "When would you prefer composition over inheritance?",
+    "hi": "Inheritance की जगह composition कब prefer करेंगे?",
+    "concepts": [
+      "coupling",
+      "flexibility",
+      "reuse"
+    ],
+    "practical_followup_en": "Can you describe a concrete example?",
+    "practical_followup_hi": "एक practical example बताएँ?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Delegate behavior through interfaces or strategy objects; inheritance for a genuine substitutable relationship.",
+    "known_misconceptions": "Composition is always superior; inheritance is needed for all reuse."
+  },
+  {
+    "id": "Q06",
+    "competency": "Data structures",
+    "difficulty": "foundational",
+    "en": "When would a queue be more useful than a stack?",
+    "hi": "Stack की जगह queue कब useful होगी?",
+    "concepts": [
+      "FIFO",
+      "LIFO"
+    ],
+    "practical_followup_en": "How would you handle a burst of work?",
+    "practical_followup_hi": "अचानक बहुत काम आए तो कैसे handle करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Use FIFO for job scheduling or breadth-first traversal; use priority queue if ordering differs.",
+    "known_misconceptions": "A queue is LIFO; a stack preserves arrival order."
+  },
+  {
+    "id": "Q07",
+    "competency": "Data structures",
+    "difficulty": "foundational",
+    "en": "How would you find an item in a sorted array?",
+    "hi": "Sorted array में item कैसे खोजेंगे?",
+    "concepts": [
+      "binary search",
+      "bounds"
+    ],
+    "practical_followup_en": "What if the array is not sorted?",
+    "practical_followup_hi": "Array sorted नहीं हो तो?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Binary search iterative or recursive; linear scan may be reasonable for tiny input.",
+    "known_misconceptions": "Binary search works unchanged on arbitrary unsorted arrays."
+  },
+  {
+    "id": "Q08",
+    "competency": "Data structures",
+    "difficulty": "foundational",
+    "en": "How would you detect a cycle in a linked list?",
+    "hi": "Linked list में cycle कैसे detect करेंगे?",
+    "concepts": [
+      "visited set",
+      "two pointers"
+    ],
+    "practical_followup_en": "How could you reduce extra memory?",
+    "practical_followup_hi": "Extra memory कैसे कम करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Floyd slow/fast pointers or visited-node identity set.",
+    "known_misconceptions": "Compare node values instead of node identities; cycles must begin at head."
+  },
+  {
+    "id": "Q09",
+    "competency": "Databases",
+    "difficulty": "foundational",
+    "en": "Why use a transaction for a money transfer?",
+    "hi": "Money transfer के लिए transaction क्यों use करेंगे?",
+    "concepts": [
+      "atomicity",
+      "rollback"
+    ],
+    "practical_followup_en": "What if the second update fails?",
+    "practical_followup_hi": "Second update fail हो जाए तो?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Atomic debit/credit with transaction and appropriate isolation; ledger with equivalent consistency.",
+    "known_misconceptions": "A transaction is just faster; independently committed steps cannot fail halfway."
+  },
+  {
+    "id": "Q10",
+    "competency": "Databases",
+    "difficulty": "foundational",
+    "en": "How do inner and left joins differ?",
+    "hi": "Inner और left join में क्या फर्क है?",
+    "concepts": [
+      "matching rows",
+      "unmatched left rows"
+    ],
+    "practical_followup_en": "How would missing matches appear?",
+    "practical_followup_hi": "Missing matches कैसे दिखेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Inner returns matches; left preserves left rows with null right fields.",
+    "known_misconceptions": "Left join preserves every row from both sides; null right values mean no left row."
+  },
+  {
+    "id": "Q11",
+    "competency": "Databases",
+    "difficulty": "foundational",
+    "en": "How would you prevent duplicate records?",
+    "hi": "Duplicate database records कैसे रोकेंगे?",
+    "concepts": [
+      "unique constraint",
+      "atomic insert"
+    ],
+    "practical_followup_en": "What if two requests arrive together?",
+    "practical_followup_hi": "दो requests साथ आएँ तो?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Database unique index with atomic upsert; transactional locking where justified.",
+    "known_misconceptions": "Check then insert without atomicity is enough under concurrency."
+  },
+  {
+    "id": "Q12",
+    "competency": "API reliability",
+    "difficulty": "foundational",
+    "en": "When should an API return a client error rather than a server error?",
+    "hi": "API में client error और server error कब return करेंगे?",
+    "concepts": [
+      "4xx",
+      "5xx",
+      "validation"
+    ],
+    "practical_followup_en": "How should a client react to invalid input?",
+    "practical_followup_hi": "Invalid input पर client क्या करे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Explain invalid input as 4xx and unexpected processing failure as 5xx.",
+    "known_misconceptions": "All exceptions should be 500; all failed requests should be 400."
+  },
+  {
+    "id": "Q13",
+    "competency": "API reliability",
+    "difficulty": "foundational",
+    "en": "Why paginate a large result set?",
+    "hi": "Large result set को paginate क्यों करेंगे?",
+    "concepts": [
+      "bounded response",
+      "latency"
+    ],
+    "practical_followup_en": "How could changing data affect pagination?",
+    "practical_followup_hi": "Data change होने पर pagination पर क्या असर होगा?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Cursor or offset pagination; stream/export for a different use case.",
+    "known_misconceptions": "Pagination means fetching everything on the server and sending only part is always optimal."
+  },
+  {
+    "id": "Q14",
+    "competency": "API reliability",
+    "difficulty": "foundational",
+    "en": "How would you handle temporary dependency failures?",
+    "hi": "Temporary dependency failure कैसे handle करेंगे?",
+    "concepts": [
+      "timeouts",
+      "backoff",
+      "bounded retry"
+    ],
+    "practical_followup_en": "When should retries stop?",
+    "practical_followup_hi": "Retries कब रोकेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Bounded exponential backoff, jitter, timeout budget, circuit breaker; retry only safe operations.",
+    "known_misconceptions": "Retry forever; retry non-idempotent operations without safeguards."
+  },
+  {
+    "id": "Q15",
+    "competency": "Debugging",
+    "difficulty": "foundational",
+    "en": "How would you investigate a memory leak?",
+    "hi": "Memory leak कैसे investigate करेंगे?",
+    "concepts": [
+      "heap",
+      "retained objects",
+      "measurement"
+    ],
+    "practical_followup_en": "How would you verify a fix?",
+    "practical_followup_hi": "Fix कैसे verify करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Compare heap snapshots, allocation profiles, cache growth or reference retention over time.",
+    "known_misconceptions": "High memory usage alone proves a leak; restart identifies source."
+  },
+  {
+    "id": "Q16",
+    "competency": "Debugging",
+    "difficulty": "foundational",
+    "en": "How would you investigate an intermittent error?",
+    "hi": "कभी-कभी आने वाले error को कैसे investigate करेंगे?",
+    "concepts": [
+      "correlation",
+      "logs",
+      "reproduction"
+    ],
+    "practical_followup_en": "What context would you log?",
+    "practical_followup_hi": "Logs में कौन सा context रखेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Correlate request IDs, reproduce with minimal conditions, inspect timing and dependencies.",
+    "known_misconceptions": "An intermittent issue cannot be investigated; ignore until consistent."
+  },
+  {
+    "id": "Q17",
+    "competency": "Debugging",
+    "difficulty": "foundational",
+    "en": "How would you diagnose a failed deployment?",
+    "hi": "Failed deployment को कैसे diagnose करेंगे?",
+    "concepts": [
+      "health",
+      "logs",
+      "rollback"
+    ],
+    "practical_followup_en": "How would you reduce impact on users?",
+    "practical_followup_hi": "Users पर impact कैसे कम करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Compare recent releases/config, health probes and logs; rollback safely then validate.",
+    "known_misconceptions": "Deploy again blindly; a successful build guarantees successful runtime."
+  },
+  {
+    "id": "Q18",
+    "competency": "Software design",
+    "difficulty": "foundational",
+    "en": "Why separate business logic from HTTP handlers?",
+    "hi": "Business logic को HTTP handlers से अलग क्यों रखेंगे?",
+    "concepts": [
+      "testability",
+      "separation",
+      "reuse"
+    ],
+    "practical_followup_en": "How would you test the logic?",
+    "practical_followup_hi": "Logic को कैसे test करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Pure services or domain functions independent of transport; thin controllers.",
+    "known_misconceptions": "Business logic must be in HTTP handlers to be testable."
+  },
+  {
+    "id": "Q19",
+    "competency": "Software design",
+    "difficulty": "foundational",
+    "en": "What makes a useful unit test?",
+    "hi": "Useful unit test की क्या qualities हैं?",
+    "concepts": [
+      "deterministic",
+      "focused",
+      "assertions"
+    ],
+    "practical_followup_en": "How would you test a failure path?",
+    "practical_followup_hi": "Failure path कैसे test करेंगे?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Test observable behavior with deterministic fixtures and edge cases; mock boundaries where needed.",
+    "known_misconceptions": "High line coverage alone proves correctness; unit tests should depend on live services."
+  },
+  {
+    "id": "Q20",
+    "competency": "Software design",
+    "difficulty": "foundational",
+    "en": "How would you avoid a race condition when updating shared state?",
+    "hi": "Shared state update में race condition कैसे रोकेंगे?",
+    "concepts": [
+      "atomic operations",
+      "locks",
+      "transactions"
+    ],
+    "practical_followup_en": "What trade-off could locking introduce?",
+    "practical_followup_hi": "Locking से क्या trade-off होगा?",
+    "clarifying_followup_en": "Could you explain your reasoning with a small example?",
+    "clarifying_followup_hi": "एक छोटे example से अपना approach समझाएँ?",
+    "completion": "Accept justified alternatives; stop after two probes.",
+    "evidence_instruction": "Extract actual candidate wording; mark uncertain or unassessed.",
+    "acceptable_alternatives": "Atomic database update, optimistic versioning, mutex or transaction according to shared-state boundary.",
+    "known_misconceptions": "Read then write is inherently atomic; one process lock protects all distributed writers."
+  }
+]

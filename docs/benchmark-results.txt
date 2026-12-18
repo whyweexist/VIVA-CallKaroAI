@@ -1,0 +1,14 @@
+
+> viva-interview-studio@2.0.0 benchmark
+> node scripts/benchmark.js
+
+(node:2742) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "environment": "v22.16.0",
+  "storage": "in-memory SQLite, 100 synthetic records",
+  "samples": 100,
+  "operation": "store.get (not HTTP)",
+  "p95_ms": 0.02515799999999757,
+  "rss_mb": 34.77734375
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "name": "name",
+    "instruction": "Explicitly confirmed applicant name; unknown if not confirmed",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "college",
+    "instruction": "Confirmed or corrected college only",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "graduation_year",
+    "instruction": "Confirmed four-digit year only",
+    "suggested_type": "number or text if unknown cannot be represented",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "city",
+    "instruction": "Confirmed or corrected current city",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "notice_period",
+    "instruction": "Preserve exact response, unknown if missing",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "interview_language",
+    "instruction": "English, Hindi or mixed based on actual call",
+    "suggested_type": "selector",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "interview_status",
+    "instruction": "Completed only for normal close with 3–5 primary questions; otherwise actual exit reason",
+    "suggested_type": "selector",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "primary_questions_asked",
+    "instruction": "Count primary technical questions only, not probes",
+    "suggested_type": "number",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "technical_answers",
+    "instruction": "Question ID and factual candidate answer summary; distinguish unanswered and unclear",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "followup_answers",
+    "instruction": "Actual follow-up questions and answers, never expected answer",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "candidate_quotes",
+    "instruction": "Exact candidate utterances with question ID; no fabricated quotes",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "concepts_demonstrated",
+    "instruction": "Only concepts supported by candidate answer; no hiring decision",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "topics_requiring_clarification",
+    "instruction": "Topics with partial or ambiguous evidence",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "missing_information",
+    "instruction": "List unconfirmed metadata fields",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "callback_request",
+    "instruction": "Whether explicitly requested; unknown if not established",
+    "suggested_type": "selector (yes/no/unknown)",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "preferred_callback_time",
+    "instruction": "Exact requested date/time/timezone; do not claim scheduled",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "candidate_interest_status",
+    "instruction": "Explicit interest or decline only",
+    "suggested_type": "selector",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "hr_summary",
+    "instruction": "Concise factual summary with completion status and uncertainties",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  },
+  {
+    "name": "data_quality_concerns",
+    "instruction": "Unclear audio, conflicting fields or missing evidence",
+    "suggested_type": "text",
+    "unknown_policy": "Use explicit unknown or null where supported; never fabricate."
+  }
+]
